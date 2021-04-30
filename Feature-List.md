@@ -40,4 +40,4 @@
 * The ability to hand write notes/draw images and upload them
 * Friends list and ability to share manuals/stratagems
 * Favorites
-* Auto save
+* Auto save (finished)
